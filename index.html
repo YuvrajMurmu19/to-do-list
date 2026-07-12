@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="to-do-app">
+
+        <div class="top">
+
+            <div>
+                <h4 id="greeting"></h4>
+                <h1>To Do List</h1>
+                <div class="datetime"></div>
+            </div>
+
+            <div class="toggleMode">
+                <i class="fa-solid fa-sun toggleicon sun"></i>
+                <i class="fa-solid fa-moon toggleicon moon hidden"></i>
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="statbox">
+                <i class="fa-solid fa-list-check"></i>
+
+                <div>
+                    <span id="total">0</span>
+                    <p>Total</p>
+                </div>
+            </div>
+
+            <div class="statbox">
+                <i class="fa-solid fa-hourglass-half"></i>
+
+                <div>
+                    <span id="pending">0</span>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="statbox">
+                <i class="fa-solid fa-circle-check"></i>
+
+                <div>
+                    <span id="complete">0</span>
+                    <p>Completed</p>
+                </div>
+            </div>
+
+            <div class="statbox">
+                <i class="fa-solid fa-chart-line"></i>
+
+                <div>
+                    <span id="progress">0%</span>
+                    <p>Progress</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="taskbar">
+
+            <input
+                type="text"
+                id="task-field"
+                placeholder="Enter task..."
+            >
+
+            <select id="priority">
+                <option value="Easy">🟢 Easy</option>
+                <option value="Medium">🟡 Medium</option>
+                <option value="Hard">🔴 Hard</option>
+            </select>
+
+            <input
+                type="date"
+                id="date"
+            >
+
+            <button id="add-task">
+                + Add Task
+            </button>
+
+        </div>
+
+        <div class="filter-bar">
+
+            <input
+                type="text"
+                id="searchTask"
+                placeholder="Search task..."
+            >
+
+            <select id="statusFilter">
+                <option value="All">All Tasks</option>
+                <option value="Active">Active</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <select id="priorityFilter">
+                <option value="All">All Priorities</option>
+                <option value="Easy">Easy</option>
+                <option value="Medium">Medium</option>
+                <option value="Hard">Hard</option>
+            </select>
+
+        </div>
+
+        <div class="taskListContainer">
+
+            <ul id="taskList">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
